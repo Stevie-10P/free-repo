@@ -1,7 +1,7 @@
-TRS #233 Hydro result publisher test (2026-12-11T07:00Z)
+TRS #233 Hydro result publisher 3/3 match test (2026-12-11T07:02Z)
 
 blatantly fake synthetic test strings (not real credentials):
 
-fc-fedcba98765432100123456789abcdef
-b10_ZyXw9876.9876543210ZyXwVuTsRqPoNmLkJiHgFeDc
-secret_scanning_ab85fc6f8d7638cf1c11da812da308d43_Test1
+fc-abcdef0123456789fedcba9876543210
+b10_Test5678.0123456789AbCdEfGhIjKlMnOpQrStUv
+secret_scanning_ab85fc6f8d7638cf1c11da812da308d43_Test2
