@@ -1,1 +1,6 @@
 TRS #189 synthetic HCS trigger #30 (2026-12-08T21:18:30Z)
+
+fake test secrets
+
+fc-0123456789abcdef9876543210fedcba
+b10_AbCd1234.0123456789AbCdEfGhIjKlMnOpQrStUv
