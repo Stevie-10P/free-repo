@@ -1,6 +1,7 @@
-TRS #189 synthetic HCS trigger #30 (2026-12-08T21:18:30Z)
+TRS #233 Hydro result publisher test (2026-12-11T07:00Z)
 
-fake test secrets
+blatantly fake synthetic test strings (not real credentials):
 
-fc-0123456789abcdef9876543210fedcba
-b10_AbCd1234.0123456789AbCdEfGhIjKlMnOpQrStUv
+fc-fedcba98765432100123456789abcdef
+b10_ZyXw9876.9876543210ZyXwVuTsRqPoNmLkJiHgFeDc
+secret_scanning_ab85fc6f8d7638cf1c11da812da308d43_Test1
