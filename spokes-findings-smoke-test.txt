@@ -1,0 +1,6 @@
+TRS #244 Spokes ScanFinding smoke test (2026-12-12T03:00Z)
+
+Obviously fake synthetic placeholder strings (not real credentials):
+
+glads_test_FAKE0123456789TESTDUMMY0123456789AB1
+cosmo_deadbeef0123456789abcdef00000001
